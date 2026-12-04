@@ -8,8 +8,13 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
+<<<<<<< HEAD
       "cwd": ".",
       "program": "build/Debug/outDebug",
+=======
+      "cwd": "c:/Users/Acer/OneDrive/Desktop/Project Of C",
+      "program": "c:/Users/Acer/OneDrive/Desktop/Project Of C/build/Debug/outDebug",
+>>>>>>> b377785bd07010ccbecd7a0ed9234fd123fd09ee
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
